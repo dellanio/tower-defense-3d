@@ -9,7 +9,7 @@
     "shot": "node tools/shot.mjs"
   },
   "devDependencies": {
-    "playwright": "1.49.1",
+    "playwright": "1.66.0",
     "three": "0.160.0"
   }
 }
